@@ -1,0 +1,940 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Discover the best anime PFPs for Discord, Instagram, TikTok, gaming and social media. Find stylish, high-quality profile pictures that match your personality.">
+  <meta name="theme-color" content="#0b0b10">
+  <meta property="og:title" content="Best Anime PFPs for Your Profile | CoolPFP">
+  <meta property="og:description" content="Stylish, unique and high-quality anime profile pictures for social media and gaming profiles.">
+  <meta property="og:type" content="article">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Best Anime PFPs for Your Profile | CoolPFP">
+  <meta name="twitter:description" content="Find stylish anime profile pictures for Discord, Instagram, TikTok and gaming.">
+  <link rel="canonical" href="https://coolpfpp.com/">
+  <title>Best Anime PFPs for Your Profile | CoolPFP</title>
+
+  <style>
+    /* =========================
+       Design Tokens
+    ========================== */
+    :root {
+      --bg: #09090d;
+      --surface: #111118;
+      --surface-2: #171720;
+      --surface-3: #1d1d28;
+      --text: #f7f7fb;
+      --muted: #a6a6b4;
+      --line: rgba(255,255,255,.09);
+      --accent: #9b7cff;
+      --accent-2: #d58cff;
+      --accent-soft: rgba(155,124,255,.14);
+      --max: 1180px;
+      --article: 820px;
+      --radius: 22px;
+      --radius-sm: 14px;
+      --shadow: 0 24px 70px rgba(0,0,0,.34);
+      --ease: cubic-bezier(.2,.75,.25,1);
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      min-height: 100vh;
+      background:
+        radial-gradient(circle at 80% 0%, rgba(155,124,255,.10), transparent 30rem),
+        radial-gradient(circle at 10% 25%, rgba(80,120,255,.06), transparent 28rem),
+        var(--bg);
+      color: var(--text);
+      font-family: Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.75;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a { color: inherit; }
+    button, a { -webkit-tap-highlight-color: transparent; }
+
+    .container {
+      width: min(calc(100% - 40px), var(--max));
+      margin-inline: auto;
+    }
+
+    /* =========================
+       Header
+    ========================== */
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      border-bottom: 1px solid var(--line);
+      background: rgba(9,9,13,.82);
+      backdrop-filter: blur(18px);
+    }
+
+    .nav {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 11px;
+      text-decoration: none;
+      font-weight: 850;
+      letter-spacing: -.04em;
+      font-size: 1.25rem;
+    }
+
+    .brand-mark {
+      width: 34px;
+      height: 34px;
+      border-radius: 11px;
+      position: relative;
+      background: linear-gradient(145deg, #b99cff, #7054db);
+      box-shadow: 0 9px 28px rgba(155,124,255,.24);
+      overflow: hidden;
+    }
+
+    .brand-mark::before,
+    .brand-mark::after {
+      content: "";
+      position: absolute;
+      border-radius: 50%;
+      border: 2px solid rgba(255,255,255,.8);
+    }
+
+    .brand-mark::before { width: 17px; height: 17px; left: 8px; top: 8px; }
+    .brand-mark::after { width: 5px; height: 5px; left: 14px; top: 14px; background: rgba(255,255,255,.9); }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      color: #c7c7d2;
+      font-size: .9rem;
+      padding: 9px 11px;
+      border-radius: 10px;
+      transition: .25s var(--ease);
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus-visible {
+      color: #fff;
+      background: rgba(255,255,255,.06);
+      outline: none;
+    }
+
+    .nav-cta {
+      text-decoration: none;
+      background: #f4f2ff;
+      color: #17131f !important;
+      font-weight: 750;
+      padding: 10px 17px !important;
+      border-radius: 11px !important;
+      margin-left: 5px;
+    }
+
+    .nav-cta:hover { transform: translateY(-1px); background: #fff; }
+
+    .menu-btn {
+      display: none;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      color: var(--text);
+      width: 42px;
+      height: 42px;
+      border-radius: 12px;
+      cursor: pointer;
+      font-size: 1.15rem;
+    }
+
+    /* =========================
+       Hero
+    ========================== */
+    .hero {
+      position: relative;
+      overflow: hidden;
+      padding: 108px 0 82px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .hero-inner {
+      max-width: 920px;
+      position: relative;
+      z-index: 2;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      color: #cfc5ff;
+      background: var(--accent-soft);
+      border: 1px solid rgba(155,124,255,.2);
+      border-radius: 999px;
+      padding: 7px 12px;
+      font-size: .72rem;
+      font-weight: 800;
+      letter-spacing: .12em;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: var(--accent);
+      box-shadow: 0 0 0 5px rgba(155,124,255,.1);
+    }
+
+    h1 {
+      max-width: 900px;
+      margin-top: 24px;
+      font-size: clamp(2.55rem, 6vw, 5.15rem);
+      line-height: 1.02;
+      letter-spacing: -.065em;
+      text-wrap: balance;
+    }
+
+    .hero-copy {
+      max-width: 720px;
+      color: var(--muted);
+      font-size: clamp(1rem, 2vw, 1.16rem);
+      margin-top: 25px;
+    }
+
+    .meta {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px 22px;
+      color: #8f8f9e;
+      font-size: .82rem;
+      margin-top: 28px;
+    }
+
+    .meta span { display: inline-flex; align-items: center; gap: 8px; }
+    .meta b { color: #d7d7df; font-weight: 650; }
+
+    .hero-art {
+      position: absolute;
+      width: 430px;
+      height: 430px;
+      right: -80px;
+      top: 40px;
+      opacity: .78;
+      pointer-events: none;
+    }
+
+    .orb {
+      position: absolute;
+      inset: 65px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 38% 30%, rgba(255,255,255,.2), transparent 12%),
+                  radial-gradient(circle, rgba(155,124,255,.28), rgba(89,64,160,.04) 58%, transparent 70%);
+      border: 1px solid rgba(180,160,255,.16);
+      box-shadow: inset 0 0 60px rgba(155,124,255,.12), 0 0 80px rgba(155,124,255,.08);
+    }
+
+    .ring {
+      position: absolute;
+      border: 1px solid rgba(190,176,255,.18);
+      border-radius: 50%;
+      transform: rotate(-18deg);
+    }
+
+    .ring.r1 { inset: 35px 8px 105px 105px; }
+    .ring.r2 { inset: 95px 65px 25px 25px; }
+    .ring.r3 { inset: 15px 100px 125px 20px; }
+
+    .hero-grid {
+      position: absolute;
+      inset: 0;
+      background-image: linear-gradient(rgba(255,255,255,.025) 1px, transparent 1px),
+                        linear-gradient(90deg, rgba(255,255,255,.025) 1px, transparent 1px);
+      background-size: 44px 44px;
+      mask-image: linear-gradient(to right, transparent, black 25%, black 72%, transparent);
+      opacity: .55;
+    }
+
+    /* =========================
+       Article
+    ========================== */
+    main { padding: 72px 0 90px; }
+
+    article {
+      max-width: var(--article);
+      margin-inline: auto;
+    }
+
+    article section { margin-top: 68px; }
+
+    article h2 {
+      font-size: clamp(1.65rem, 3vw, 2.25rem);
+      line-height: 1.18;
+      letter-spacing: -.035em;
+      margin-bottom: 18px;
+    }
+
+    article h3 {
+      font-size: 1.05rem;
+      line-height: 1.3;
+      margin-bottom: 8px;
+      letter-spacing: -.01em;
+    }
+
+    article p {
+      color: #bcbcc8;
+      font-size: 1rem;
+      margin-bottom: 18px;
+    }
+
+    article strong { color: #f0eff5; }
+
+    .intro {
+      padding-bottom: 4px;
+    }
+
+    .intro a {
+      color: #d2c6ff;
+      text-decoration: underline;
+      text-decoration-color: rgba(155,124,255,.55);
+      text-underline-offset: 4px;
+      transition: .2s ease;
+    }
+
+    .intro a:hover { color: #fff; text-decoration-color: var(--accent); }
+
+    .callout {
+      margin-top: 28px;
+      padding: 22px 24px;
+      border: 1px solid var(--line);
+      border-left: 3px solid var(--accent);
+      border-radius: var(--radius-sm);
+      background: linear-gradient(135deg, rgba(155,124,255,.08), rgba(255,255,255,.025));
+      color: #c9c7d4;
+    }
+
+    /* =========================
+       Style Cards
+    ========================== */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 14px;
+      margin-top: 28px;
+    }
+
+    .card {
+      position: relative;
+      min-height: 172px;
+      padding: 24px;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: var(--radius);
+      background: linear-gradient(145deg, rgba(255,255,255,.045), rgba(255,255,255,.018));
+      transition: transform .3s var(--ease), border-color .3s ease, background .3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: rgba(155,124,255,.28);
+      background: linear-gradient(145deg, rgba(155,124,255,.09), rgba(255,255,255,.02));
+    }
+
+    .card-number {
+      color: #837c96;
+      font-size: .74rem;
+      font-weight: 800;
+      letter-spacing: .12em;
+    }
+
+    .card h3 { margin-top: 13px; }
+    .card p { font-size: .9rem; margin: 0; color: #9999a8; }
+
+    .card::after {
+      content: "";
+      position: absolute;
+      width: 120px;
+      height: 120px;
+      right: -50px;
+      bottom: -65px;
+      border-radius: 50%;
+      background: rgba(155,124,255,.12);
+      filter: blur(4px);
+    }
+
+    /* =========================
+       Checklist
+    ========================== */
+    .checklist {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 10px;
+      margin-top: 26px;
+    }
+
+    .check {
+      display: flex;
+      gap: 13px;
+      align-items: flex-start;
+      padding: 17px;
+      border-radius: 15px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+    }
+
+    .check-icon {
+      flex: 0 0 auto;
+      width: 25px;
+      height: 25px;
+      display: grid;
+      place-items: center;
+      border-radius: 8px;
+      background: var(--accent-soft);
+      color: #cfc4ff;
+      font-size: .8rem;
+      font-weight: 900;
+    }
+
+    .check h3 { margin: 0 0 3px; }
+    .check p { margin: 0; font-size: .86rem; color: #90909d; }
+
+    /* =========================
+       Platforms
+    ========================== */
+    .platforms {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 27px;
+    }
+
+    .platform {
+      padding: 19px;
+      border: 1px solid var(--line);
+      background: var(--surface);
+      border-radius: 16px;
+    }
+
+    .platform-name {
+      font-weight: 750;
+      margin-bottom: 5px;
+    }
+
+    .platform p { font-size: .83rem; color: #8e8e9b; margin: 0; line-height: 1.55; }
+
+    /* =========================
+       Tips
+    ========================== */
+    .tips {
+      margin-top: 25px;
+      display: grid;
+      gap: 10px;
+    }
+
+    .tip {
+      display: grid;
+      grid-template-columns: 45px 1fr;
+      align-items: center;
+      gap: 14px;
+      padding: 16px 18px;
+      background: var(--surface);
+      border: 1px solid var(--line);
+      border-radius: 15px;
+    }
+
+    .tip-num {
+      display: grid;
+      place-items: center;
+      width: 39px;
+      height: 39px;
+      border-radius: 12px;
+      background: linear-gradient(145deg, rgba(155,124,255,.22), rgba(155,124,255,.07));
+      color: #d7ceff;
+      font-weight: 850;
+    }
+
+    .tip h3 { margin: 0 0 2px; }
+    .tip p { margin: 0; font-size: .87rem; color: #92929f; }
+
+    /* =========================
+       FAQ
+    ========================== */
+    .faq {
+      margin-top: 25px;
+      border-top: 1px solid var(--line);
+    }
+
+    details {
+      border-bottom: 1px solid var(--line);
+      padding: 0;
+    }
+
+    summary {
+      list-style: none;
+      cursor: pointer;
+      padding: 21px 3px;
+      font-weight: 700;
+      color: #e9e8ee;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    summary::-webkit-details-marker { display: none; }
+
+    summary::after {
+      content: "+";
+      color: #9990ba;
+      font-size: 1.35rem;
+      font-weight: 400;
+      transition: transform .2s ease;
+    }
+
+    details[open] summary::after { transform: rotate(45deg); }
+
+    details p {
+      padding: 0 38px 21px 3px;
+      margin: 0;
+      font-size: .92rem;
+      color: #9999a7;
+    }
+
+    /* =========================
+       CTA
+    ========================== */
+    .cta {
+      position: relative;
+      overflow: hidden;
+      margin-top: 78px;
+      padding: 48px;
+      border-radius: 26px;
+      border: 1px solid rgba(155,124,255,.18);
+      background:
+        radial-gradient(circle at 90% 10%, rgba(155,124,255,.22), transparent 35%),
+        linear-gradient(135deg, #171521, #101016);
+      box-shadow: var(--shadow);
+    }
+
+    .cta h2 { margin-bottom: 9px; }
+    .cta p { max-width: 600px; margin-bottom: 23px; }
+
+    .cta-button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      text-decoration: none;
+      padding: 12px 19px;
+      border-radius: 12px;
+      background: #f3f0ff;
+      color: #18151e;
+      font-weight: 800;
+      transition: .25s var(--ease);
+    }
+
+    .cta-button:hover { transform: translateY(-2px); box-shadow: 0 10px 30px rgba(0,0,0,.25); }
+
+    /* =========================
+       Footer
+    ========================== */
+    footer {
+      border-top: 1px solid var(--line);
+      background: #07070a;
+      padding: 48px 0 30px;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: 1.5fr 1fr;
+      gap: 40px;
+      align-items: start;
+    }
+
+    .footer-copy {
+      max-width: 450px;
+      color: #858591;
+      font-size: .88rem;
+      margin-top: 15px;
+    }
+
+    .footer-links {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 11px 24px;
+    }
+
+    .footer-links a {
+      color: #9a9aa7;
+      text-decoration: none;
+      font-size: .84rem;
+      transition: color .2s ease;
+    }
+
+    .footer-links a:hover { color: #fff; }
+
+    .copyright {
+      border-top: 1px solid var(--line);
+      margin-top: 38px;
+      padding-top: 20px;
+      color: #64646e;
+      font-size: .76rem;
+    }
+
+    /* =========================
+       Responsive
+    ========================== */
+    @media (max-width: 920px) {
+      .nav-links {
+        position: absolute;
+        top: 75px;
+        left: 20px;
+        right: 20px;
+        display: none;
+        flex-direction: column;
+        align-items: stretch;
+        padding: 10px;
+        border: 1px solid var(--line);
+        border-radius: 16px;
+        background: rgba(17,17,24,.97);
+        box-shadow: var(--shadow);
+      }
+
+      .nav-links.open { display: flex; }
+      .nav-links a { padding: 12px 13px; }
+      .nav-cta { margin-left: 0; text-align: center; }
+      .menu-btn { display: block; }
+      .hero-art { right: -190px; opacity: .45; }
+    }
+
+    @media (max-width: 720px) {
+      .container { width: min(calc(100% - 28px), var(--max)); }
+      .hero { padding: 76px 0 60px; }
+      main { padding: 52px 0 68px; }
+      article section { margin-top: 52px; }
+      .cards, .checklist { grid-template-columns: 1fr; }
+      .platforms { grid-template-columns: repeat(2, 1fr); }
+      .cta { padding: 32px 24px; }
+      .footer-grid { grid-template-columns: 1fr; }
+    }
+
+    @media (max-width: 460px) {
+      h1 { font-size: 2.45rem; }
+      .platforms { grid-template-columns: 1fr; }
+      .meta { display: grid; gap: 7px; }
+      .hero-art { display: none; }
+      .tip { grid-template-columns: 40px 1fr; padding: 14px; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after {
+        animation-duration: .01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: .01ms !important;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- =========================
+       Header / Navigation
+  ========================== -->
+  <header>
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="CoolPFP home">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <span>CoolPFP</span>
+      </a>
+
+      <button class="menu-btn" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="navLinks">
+        ☰
+      </button>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#top">Home</a>
+        <a href="#styles">Anime PFPs</a>
+        <a href="#platforms">Gaming PFPs</a>
+        <a href="#styles">Aesthetic PFPs</a>
+        <a href="#tips">Popular PFPs</a>
+        <a class="nav-cta" href="#explore">Explore PFPs</a>
+      </nav>
+    </div>
+  </header>
+
+  <div id="top"></div>
+
+  <!-- =========================
+       Article Hero
+  ========================== -->
+  <section class="hero">
+    <div class="hero-grid" aria-hidden="true"></div>
+    <div class="container">
+      <div class="hero-inner">
+        <span class="eyebrow">ANIME PFP GUIDE</span>
+        <h1>Best Anime PFPs for Your Profile – Stylish, Unique &amp; High-Quality Profile Pictures</h1>
+        <p class="hero-copy">
+          Your profile picture is a small visual detail with a surprisingly big role. Learn how to choose an anime avatar that looks sharp, feels personal, and works across your favorite social and gaming platforms.
+        </p>
+        <div class="meta" aria-label="Article metadata">
+          <span>Updated <b>August 2026</b></span>
+          <span><b>6–8 min read</b></span>
+          <span>By <b>CoolPFP Editorial Team</b></span>
+        </div>
+      </div>
+    </div>
+
+    <div class="hero-art" aria-hidden="true">
+      <div class="orb"></div>
+      <div class="ring r1"></div>
+      <div class="ring r2"></div>
+      <div class="ring r3"></div>
+    </div>
+  </section>
+
+  <!-- =========================
+       Main Article
+  ========================== -->
+  <main>
+    <article>
+      <section class="intro" aria-labelledby="intro-title">
+        <h2 id="intro-title">A Profile Picture That Feels Like You</h2>
+
+        <p>
+          A profile picture is often the first visual impression people get when they see your account. Whether you are chatting on Discord, sharing photos on Instagram, posting on TikTok, or joining a gaming community, the right image can make your profile feel more recognizable and intentional. Anime profile pictures are especially popular because they give users a simple way to express a favorite character, mood, aesthetic, or personality without needing a conventional photograph.
+        </p>
+
+        <p>
+          The best choice is not always the most dramatic image. A clean composition, recognizable face, strong colors, and a style that fits your personality can make an avatar much more memorable. Collections on CoolPFP make that discovery process easier, with options ranging from cinematic and mysterious characters to cute, minimalist, and energetic designs. If you are exploring a character-focused look, a <a href="https://coolpfpp.com/makima-pfp/">Makima PFP</a> can be one distinctive direction among many anime-inspired profile picture styles.
+        </p>
+
+        <p>
+          Before choosing an avatar, think about where you will use it and how it will appear at a small size. A picture that looks excellent as a full image may lose its impact when cropped into a circular icon. The goal is to find an anime PFP that stays clear, balanced, and instantly recognizable wherever your online identity appears.
+        </p>
+
+        <div class="callout">
+          <strong>Quick idea:</strong> Choose an image that communicates one clear mood. A focused expression, uncluttered background, and deliberate color palette usually work better than trying to fit too many visual elements into one small avatar.
+        </div>
+      </section>
+
+      <section aria-labelledby="popular-title">
+        <h2 id="popular-title">Why Anime PFPs Are So Popular</h2>
+        <p>
+          Anime avatars have moved far beyond dedicated fandom spaces. They are now a familiar part of online culture, particularly among gaming, creator, and social communities. An anime PFP can communicate personality without revealing a real-world identity, which makes it useful for people who want a recognizable digital persona while keeping their profile visually separate from their everyday life.
+        </p>
+        <p>
+          Another reason is variety. Anime-inspired artwork offers almost every visual mood imaginable: calm and understated, colorful and playful, dark and mysterious, cinematic, nostalgic, or action-oriented. That range makes it easier to find an avatar that fits an individual profile rather than forcing every account into the same visual style.
+        </p>
+      </section>
+
+      <section aria-labelledby="choose-title">
+        <h2 id="choose-title">How to Choose the Perfect Anime PFP</h2>
+        <p>
+          Start with the visual qualities that matter most to you. The following checklist can help you narrow a large collection down to an image that will remain effective across different screens and platforms.
+        </p>
+
+        <div class="checklist">
+          <div class="check">
+            <span class="check-icon">✓</span>
+            <div><h3>Character Preference</h3><p>Pick a character or visual identity that genuinely fits your interests and personality.</p></div>
+          </div>
+          <div class="check">
+            <span class="check-icon">✓</span>
+            <div><h3>Image Quality</h3><p>Use a crisp, high-resolution image so details do not disappear after resizing.</p></div>
+          </div>
+          <div class="check">
+            <span class="check-icon">✓</span>
+            <div><h3>Color Scheme</h3><p>Choose colors that work with your profile theme and remain readable in dark or light interfaces.</p></div>
+          </div>
+          <div class="check">
+            <span class="check-icon">✓</span>
+            <div><h3>Personality</h3><p>Let the expression, pose, and overall mood communicate something about your online persona.</p></div>
+          </div>
+          <div class="check">
+            <span class="check-icon">✓</span>
+            <div><h3>Platform Compatibility</h3><p>Consider circular crops, small thumbnails, and the way each platform displays avatars.</p></div>
+          </div>
+          <div class="check">
+            <span class="check-icon">✓</span>
+            <div><h3>Cropping &amp; Composition</h3><p>Face-focused framing and a clean subject area usually survive small-size cropping best.</p></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="styles" aria-labelledby="styles-title">
+        <h2 id="styles-title">Popular Anime PFP Styles</h2>
+        <p>
+          There is no single definition of the perfect anime avatar. Different styles create completely different impressions, so choosing a visual direction first can make the search much faster.
+        </p>
+
+        <div class="cards">
+          <div class="card">
+            <span class="card-number">01 / STYLE</span>
+            <h3>Dark &amp; Mysterious</h3>
+            <p>Deep shadows, restrained colors, intense expressions, and atmospheric backgrounds create a confident, enigmatic feel.</p>
+          </div>
+          <div class="card">
+            <span class="card-number">02 / STYLE</span>
+            <h3>Cute &amp; Kawaii</h3>
+            <p>Soft expressions, playful details, lighter palettes, and charming compositions bring a friendly personality to your profile.</p>
+          </div>
+          <div class="card">
+            <span class="card-number">03 / STYLE</span>
+            <h3>Minimalist Anime</h3>
+            <p>Simple framing and fewer visual elements make the character instantly readable and work especially well at small sizes.</p>
+          </div>
+          <div class="card">
+            <span class="card-number">04 / STYLE</span>
+            <h3>Action &amp; Gaming</h3>
+            <p>Dynamic poses, dramatic lighting, and stronger contrast give gaming profiles an energetic and competitive identity.</p>
+          </div>
+          <div class="card">
+            <span class="card-number">05 / STYLE</span>
+            <h3>Aesthetic &amp; Cinematic</h3>
+            <p>Carefully balanced lighting, atmospheric scenes, and sophisticated color grading create a polished editorial look.</p>
+          </div>
+          <div class="card">
+            <span class="card-number">06 / STYLE</span>
+            <h3>Black &amp; White</h3>
+            <p>Monochrome artwork can feel timeless and distinctive while keeping attention on expression, silhouette, and composition.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="platforms" aria-labelledby="platform-title">
+        <h2 id="platform-title">Best Platforms for Anime PFPs</h2>
+        <p>
+          Anime profile pictures can work across almost any service that uses an avatar. The key is adapting your image to each platform's display size and crop.
+        </p>
+
+        <div class="platforms">
+          <div class="platform"><div class="platform-name">Discord</div><p>Great for community identities, gaming servers, and character-based personas.</p></div>
+          <div class="platform"><div class="platform-name">Instagram</div><p>A clean, recognizable face or silhouette remains effective in a small circular crop.</p></div>
+          <div class="platform"><div class="platform-name">TikTok</div><p>Bold expressions and strong contrast can make an avatar easy to recognize beside short-form content.</p></div>
+          <div class="platform"><div class="platform-name">Facebook</div><p>A polished anime avatar can personalize a profile while keeping a consistent visual identity.</p></div>
+          <div class="platform"><div class="platform-name">X / Twitter</div><p>Distinctive character art can help your account stand out in fast-moving conversations and feeds.</p></div>
+          <div class="platform"><div class="platform-name">WhatsApp</div><p>Simple, face-focused compositions tend to remain recognizable in compact contact lists.</p></div>
+          <div class="platform"><div class="platform-name">Gaming Profiles</div><p>Action-oriented or darker artwork can reinforce a memorable gamer identity across communities.</p></div>
+        </div>
+      </section>
+
+      <section id="tips" aria-labelledby="tips-title">
+        <h2 id="tips-title">Tips for Making Your PFP Stand Out</h2>
+        <p>
+          A strong anime profile picture does not need complicated effects. Good visual fundamentals usually have a bigger impact.
+        </p>
+
+        <div class="tips">
+          <div class="tip"><span class="tip-num">01</span><div><h3>Choose a clear face-focused image</h3><p>Keep the primary subject easy to identify instead of hiding it behind excessive detail.</p></div></div>
+          <div class="tip"><span class="tip-num">02</span><div><h3>Use high-resolution images</h3><p>Starting with a sharp source gives you more flexibility when platforms resize or compress it.</p></div></div>
+          <div class="tip"><span class="tip-num">03</span><div><h3>Consider your profile's overall theme</h3><p>Coordinate your avatar with your banner, bio, posts, or gaming identity when possible.</p></div></div>
+          <div class="tip"><span class="tip-num">04</span><div><h3>Avoid overly busy backgrounds</h3><p>Too many details can compete with the character and become visual noise at small sizes.</p></div></div>
+          <div class="tip"><span class="tip-num">05</span><div><h3>Keep the image recognizable at small sizes</h3><p>Preview the avatar as a tiny circle before committing to it as your main profile image.</p></div></div>
+          <div class="tip"><span class="tip-num">06</span><div><h3>Match the colors with your online identity</h3><p>A consistent palette can make your profiles feel more cohesive and intentional.</p></div></div>
+        </div>
+      </section>
+
+      <section aria-labelledby="faq-title">
+        <h2 id="faq-title">Frequently Asked Questions</h2>
+        <div class="faq">
+          <details>
+            <summary>What is an anime PFP?</summary>
+            <p>An anime PFP is an anime-inspired profile picture used to represent a person or online identity on a social, messaging, community, or gaming platform.</p>
+          </details>
+          <details>
+            <summary>What size should a profile picture be?</summary>
+            <p>A square, high-resolution source is generally the safest choice because many platforms crop profile pictures into circles or other compact shapes. Check the platform's current upload guidance when exact dimensions matter.</p>
+          </details>
+          <details>
+            <summary>Which anime characters make good PFPs?</summary>
+            <p>The best character is subjective. Look for an image with a recognizable expression, strong silhouette, clean composition, and a mood that matches your personality.</p>
+          </details>
+          <details>
+            <summary>Can I use an anime PFP on Discord?</summary>
+            <p>Yes. Anime avatars are widely used on Discord. For the strongest result, choose a clear square image that remains recognizable after being displayed at a small size.</p>
+          </details>
+          <details>
+            <summary>How can I make my profile picture look better?</summary>
+            <p>Use a sharp source image, simplify the composition, keep the main subject prominent, and choose colors that work well with your overall profile theme.</p>
+          </details>
+          <details>
+            <summary>Where can I find stylish anime PFPs?</summary>
+            <p>Start with a focused PFP collection and browse by character, mood, aesthetic, or platform use. A curated collection makes it easier to compare styles before choosing your favorite.</p>
+          </details>
+        </div>
+      </section>
+
+      <!-- =========================
+           CTA
+      ========================== -->
+      <section class="cta" id="explore" aria-labelledby="cta-title">
+        <h2 id="cta-title">Find Your Next Profile Picture</h2>
+        <p>
+          Discover stylish anime, gaming, aesthetic, and character-inspired PFPs designed to make your online profile stand out.
+        </p>
+        <a class="cta-button" href="#styles">Explore CoolPFP</a>
+      </section>
+    </article>
+  </main>
+
+  <!-- =========================
+       Footer
+  ========================== -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a class="brand" href="#top" aria-label="CoolPFP home">
+            <span class="brand-mark" aria-hidden="true"></span>
+            <span>CoolPFP</span>
+          </a>
+          <p class="footer-copy">Premium profile pictures for anime fans, gamers, creators, and anyone who wants a profile that stands out.</p>
+        </div>
+
+        <nav class="footer-links" aria-label="Footer navigation">
+          <a href="#top">About</a>
+          <a href="#top">Contact</a>
+          <a href="#top">Privacy Policy</a>
+          <a href="#top">Terms</a>
+          <a href="#styles">PFP Categories</a>
+        </nav>
+      </div>
+
+      <div class="copyright">© 2026 CoolPFP. All rights reserved.</div>
+    </div>
+  </footer>
+
+  <script>
+    // Minimal mobile navigation.
+    const menuBtn = document.querySelector('.menu-btn');
+    const navLinks = document.querySelector('#navLinks');
+
+    menuBtn.addEventListener('click', () => {
+      const open = navLinks.classList.toggle('open');
+      menuBtn.setAttribute('aria-expanded', String(open));
+      menuBtn.setAttribute('aria-label', open ? 'Close navigation' : 'Open navigation');
+      menuBtn.textContent = open ? '×' : '☰';
+    });
+
+    navLinks.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        navLinks.classList.remove('open');
+        menuBtn.setAttribute('aria-expanded', 'false');
+        menuBtn.setAttribute('aria-label', 'Open navigation');
+        menuBtn.textContent = '☰';
+      });
+    });
+  </script>
+</body>
+</html>
